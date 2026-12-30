@@ -167,10 +167,10 @@ export class SliderComponent extends DashboardComponent {
    * Handle slider input.
    */
   private handleInput(event: Event): void {
-    doSerialized(() => {
+    doSerialized(async () => {
       const target = event.target as HTMLInputElement;
       this.value = Number(target.value);
-      void this.sendData('value', this.value);
+      await this.sendData('value', this.value);
     });
   }
 

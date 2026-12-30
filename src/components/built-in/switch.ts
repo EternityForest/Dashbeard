@@ -70,10 +70,10 @@ export class SwitchComponent extends DashboardComponent {
   }
 
   private handleChange(event: Event): void {
-    doSerialized(() => {
+    doSerialized(async () => {
       const target = event.target as HTMLInputElement;
       this.value = target.checked ? 1 : 0;
-      void this.sendData('value', this.value);
+      await this.sendData('value', this.value);
     });
   }
 

@@ -63,7 +63,7 @@ export class EditorSidebar extends LitElement {
 
         <!-- Component Tree Panel -->
         <details>
-          <summary>Components</summary>
+          <summary data-testid="components-pane-accordion-title">Components</summary>
           <div class="panel-content">
             <ds-editor-component-tree .editorState="${this.editorState}">
             </ds-editor-component-tree>
@@ -72,7 +72,7 @@ export class EditorSidebar extends LitElement {
 
         <!-- Property Inspector Panel -->
         <details open>
-          <summary>Properties</summary>
+          <summary data-testid="properties-pane-accordion-title">Properties</summary>
           <div class="panel-content">
             <ds-editor-property-inspector .editorState="${this.editorState}">
             </ds-editor-property-inspector>
@@ -81,7 +81,7 @@ export class EditorSidebar extends LitElement {
 
         <!-- Bindings Editor Panel -->
         <details>
-          <summary>Bindings</summary>
+          <summary data-testid="bindings-pane-accordion-title">Bindings</summary>
           <div class="panel-content">
             <ds-editor-bindings .editorState="${this.editorState}">
             </ds-editor-bindings>

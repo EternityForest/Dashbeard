@@ -95,11 +95,11 @@ export class ButtonComponent extends DashboardComponent {
   private handleClick(): void {
     if (this.enabled< .01) return;
 
-    doSerialized(() => {
+    doSerialized(async () => {
 
       this.counter = this?.targetPort.getLastData()?.value as number | 0;
       this.counter++;
-      void this.sendData('target', this.counter);
+      await this.sendData('target', this.counter);
     });
   }
 

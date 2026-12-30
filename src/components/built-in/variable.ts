@@ -134,7 +134,7 @@ export class VariableComponent extends DashboardComponent {
 
     this.value = newValue;
 
-    doSerialized(() => this.sendData('value', this.value));
+    doSerialized(async () => await this.sendData('value', this.value));
   }
 
   /**

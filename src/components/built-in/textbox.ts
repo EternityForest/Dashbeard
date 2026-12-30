@@ -76,10 +76,10 @@ export class TextboxComponent extends DashboardComponent {
   }
 
   private handleInput(event: Event): void {
-    doSerialized(() => {
+    doSerialized(async () => {
       const target = event.target as HTMLInputElement;
       this.value = target.value;
-      void this.sendData('value', this.value);
+      await this.sendData('value', this.value);
     });
   }
 
